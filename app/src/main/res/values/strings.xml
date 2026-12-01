@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">VLSC_AINotes_Lab07</string>
+    <string name="hint_title">Tiêu đề</string>
+    <string name="hint_content">Nội dung</string>
+    <string name="btn_save">Lưu Note</string>
+    <string name="status_count">Tổng số Note: %1$d</string>
+    <string name="btn_edit">Sửa</string>
+    <string name="btn_delete">Xóa</string>
+    <string name="dialog_edit_title">Chỉnh sửa Note</string>
+    <string name="dialog_save">Lưu</string>
+    <string name="dialog_cancel">Hủy</string>
+    <string name="msg_empty_input">Vui lòng nhập đầy đủ tiêu đề và nội dung</string>
 </resources>

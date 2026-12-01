@@ -18,6 +18,21 @@ class NoteAdapter(
     ) : RecyclerView.ViewHolder(binding.root) {
 
         init {
+            // Click vào Note để chỉnh sửa
+            binding.root.setOnClickListener {
+                val position = bindingAdapterPosition
+                if (position != RecyclerView.NO_POSITION) {
+                    onEditClick(getItem(position))
+                }
+            }
+            // Long-press vào Note để xóa
+            binding.root.setOnLongClickListener {
+                val position = bindingAdapterPosition
+                if (position != RecyclerView.NO_POSITION) {
+                    onDeleteClick(getItem(position))
+                }
+                true
+            }
             binding.btnEdit.setOnClickListener {
                 val position = bindingAdapterPosition
                 if (position != RecyclerView.NO_POSITION) {
